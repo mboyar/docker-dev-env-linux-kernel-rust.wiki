@@ -7,3 +7,14 @@
 
 ### Starting something
 * `docker run --rm -it  -v /media/mboyar/f268e765-a98d-4971-b365-baec1ff5cf02/docker-buildroot:/root/buildroot  mboyar/dev-env-linux-kernel-rust:latest`
+
+### Training Content
+1. Intro to docker (docker engine vs docker desktop, existing dockerfile, Usage in VSCode)
+1. Intro to buildroot config
+1. Intro to Linux Kernel config
+1. Intro to qemu emulator usage
+1. Intro to Rust learning
+1. Bonus sec: ext4 loop mounting and updating an image
+1. Bonus sec: Why are not we building kernel in buildroot?
+1. Bonus sec: Why are not we building buildroot with clang?
+1. Future lesson: riscv cross platform
