@@ -19,3 +19,4 @@
 1. Bonus sec: Why are not we building buildroot with clang?
 1. Bonus sec: Using docker volumes as big compiling disk target
 1. Future lesson: riscv cross platform
+1. Future lesson: deep dive to device drivers in rust
