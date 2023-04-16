@@ -17,4 +17,5 @@
 1. Bonus sec: ext4 loop mounting and updating an image
 1. Bonus sec: Why are not we building kernel in buildroot?
 1. Bonus sec: Why are not we building buildroot with clang?
+1. Bonus sec: Using docker volumes as big compiling disk target
 1. Future lesson: riscv cross platform
