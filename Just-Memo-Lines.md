@@ -20,3 +20,16 @@
 1. Bonus sec: Using docker volumes as big compiling disk target
 1. Future lesson: riscv cross platform
 1. Future lesson: deep dive to device drivers in rust
+
+### Loop Device Usage
+#### Mounting
+```
+DEV_LOOP=$(losetup -f)
+losetup $DEV_LOOP /tmp/rootfs.ext2
+mount $DEV_LOOP /mnt
+```
+#### Umounting
+```
+umount /mnt
+losetup -d $DEV_LOOP
+```
